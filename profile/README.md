@@ -14,7 +14,7 @@
   <a href="https://app.liqdar.com/">Open the app</a>
 </p>
 
-<p align="center"><a href="https://liqdar.com/"><img src="preview.jpg" width="800" alt="Liqdar: BTC liquidation heatmap"></a></p>
+<p align="center"><a href="https://liqdar.com/"><img src="preview.jpg" width="800" alt="Liqdar: crypto futures screener and money-flow chart"></a></p>
 
 ## What it is
 
